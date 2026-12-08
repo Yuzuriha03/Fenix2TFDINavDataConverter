@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **项目已迁移 / Repository Moved**
+>
+> 本项目已与 `iFly-NDB` 合并为统一项目 **[fenix_ndb_converter](https://github.com/Yuzuriha03/fenix_ndb_converter)**，并已归档不再维护。
+> 后续所有功能更新、格式适配与问题反馈，请前往新仓库：
+> https://github.com/Yuzuriha03/fenix_ndb_converter
+>
+> This project has been merged with `iFly-NDB` into **[fenix_ndb_converter](https://github.com/Yuzuriha03/fenix_ndb_converter)** and is now archived.
+> Please visit the new repository for all future updates, format support, and issues:
+> https://github.com/Yuzuriha03/fenix_ndb_converter
 
 # Fenix2TFDINavDataConverter
 
